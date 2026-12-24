@@ -1,0 +1,12 @@
+# GitHub publish bundle. The defaults below match this machine's portable
+# gh/git installation; override them from the profile patch layer if needed.
+- insert:
+    - id: github-publish
+      name: '@local/dsh-github-publish'
+      config:
+        ghPath: 'C:/Users/tianq/AppData/Local/fsg-tools/bin/gh.exe'
+        gitPath: 'C:/Users/tianq/AppData/Local/fsg-tools/git/cmd/git.exe'
+        proxy: 'http://127.0.0.1:7897'
+        defaultVisibility: public
+        defaultPages: true
+        defaultBranch: main

@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none">
+  <title>林澈的插画头像</title>
+  <defs>
+    <linearGradient id="bg" x1="80" y1="20" x2="720" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B1D4D"/>
+      <stop offset="0.5" stop-color="#131929"/>
+      <stop offset="1" stop-color="#07171A"/>
+    </linearGradient>
+    <radialGradient id="glowPink" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(676 154) rotate(132) scale(410 340)">
+      <stop stop-color="#E879F9" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#E879F9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(90 892) rotate(-48) scale(360 310)">
+      <stop stop-color="#22D3EE" stop-opacity="0.46"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(392 470) rotate(90) scale(300 380)">
+      <stop stop-color="#8B5CF6" stop-opacity="0.27"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="322" y1="284" x2="498" y2="612" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6CDA9"/>
+      <stop offset="0.56" stop-color="#E8B088"/>
+      <stop offset="1" stop-color="#CE8F68"/>
+    </linearGradient>
+    <linearGradient id="neck" x1="348" y1="570" x2="456" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CD8D65"/>
+      <stop offset="0.55" stop-color="#DFA57C"/>
+      <stop offset="1" stop-color="#B87A57"/>
+    </linearGradient>
+    <radialGradient id="cheekGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(344 418) rotate(74) scale(70 122)">
+      <stop stop-color="#FFE2C9" stop-opacity="0.68"/>
+      <stop offset="1" stop-color="#FFE2C9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hair" x1="316" y1="236" x2="512" y2="454" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#282235"/>
+      <stop offset="0.52" stop-color="#15131D"/>
+      <stop offset="1" stop-color="#0A0910"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="146" y1="734" x2="650" y2="1020" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#202334"/>
+      <stop offset="0.54" stop-color="#12141E"/>
+      <stop offset="1" stop-color="#090A10"/>
+    </linearGradient>
+    <linearGradient id="shirtLight" x1="286" y1="730" x2="516" y2="910" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3A3F5C" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3A3F5C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="284" y1="270" x2="526" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0ABFC"/>
+      <stop offset="0.5" stop-color="#C084FC"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <linearGradient id="halo" x1="112" y1="178" x2="690" y2="628" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0ABFC" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#C4B5FD" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="star" x1="674" y1="70" x2="742" y2="142" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5D0FE"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="316" y1="419" x2="490" y2="507" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#FFFFFF" fill-opacity="0.18"/>
+    </pattern>
+    <filter id="blur70" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <filter id="blur18" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="blur8" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="faceClip">
+      <path d="M400 256C461 256 501 308 501 388C501 431 498 472 486 512C474 559 439 603 400 608C361 603 326 559 314 512C302 472 299 431 299 388C299 308 339 256 400 256Z"/>
+    </clipPath>
+    <clipPath id="frameClip">
+      <rect width="800" height="1000"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <rect width="800" height="1000" fill="url(#bg)"/>
+
+    <!-- Ambient colour fields -->
+    <rect width="800" height="1000" fill="url(#glowPink)"/>
+    <rect width="800" height="1000" fill="url(#glowCyan)"/>
+    <rect width="800" height="1000" fill="url(#glowViolet)"/>
+    <circle cx="640" cy="168" r="168" fill="#F472B6" fill-opacity="0.16" filter="url(#blur70)"/>
+    <circle cx="102" cy="868" r="180" fill="#22D3EE" fill-opacity="0.14" filter="url(#blur70)"/>
+
+    <!-- Background geometry -->
+    <rect x="548" y="204" width="174" height="154" fill="url(#dots)" opacity="0.65"/>
+    <rect x="46" y="642" width="148" height="186" fill="url(#dots)" opacity="0.55"/>
+    <circle cx="400" cy="424" r="326" stroke="url(#halo)" stroke-width="1.6"/>
+    <circle cx="400" cy="424" r="374" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1.2"/>
+    <circle cx="400" cy="424" r="274" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1.2" stroke-dasharray="2 12"/>
+    <path d="M56 354C106 274 170 233 260 214" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M738 598C702 692 638 752 552 786" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M706 88L716.5 116.5L745 127L716.5 137.5L706 166L695.5 137.5L667 127L695.5 116.5L706 88Z" fill="url(#star)" fill-opacity="0.92"/>
+    <circle cx="96" cy="152" r="5" fill="#F0ABFC" fill-opacity="0.8"/>
+    <circle cx="122" cy="122" r="2.4" fill="#FFFFFF" fill-opacity="0.55"/>
+    <rect x="64" y="450" width="62" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.14" transform="rotate(-32 64 450)"/>
+
+    <!-- Neck -->
+    <path d="M345 562C348 628 349 685 337 722C366 750 434 750 463 722C451 685 452 628 455 562Z" fill="url(#neck)"/>
+    <path d="M345 562C362 594 438 594 455 562L452 614C426 632 374 632 348 614Z" fill="#9C5F42" fill-opacity="0.28"/>
+
+    <!-- Shoulders / crew-neck knit -->
+    <path d="M92 1000C102 864 174 766 290 730C300 768 338 786 400 786C462 786 500 768 510 730C626 766 698 864 708 1000Z" fill="url(#shirt)"/>
+    <path d="M290 730C300 768 338 786 400 786C462 786 500 768 510 730C541 741 570 758 595 779C556 811 484 831 400 831C316 831 244 811 205 779C230 758 259 741 290 730Z" fill="url(#shirtLight)"/>
+    <path d="M288 731C302 770 340 790 400 790C460 790 498 770 512 731" stroke="#2C3045" stroke-width="12" stroke-linecap="round"/>
+    <path d="M288 731C302 770 340 790 400 790C460 790 498 770 512 731" stroke="#59607E" stroke-opacity="0.38" stroke-width="2" stroke-linecap="round"/>
+    <path d="M152 866C184 804 230 767 286 746" stroke="#F0ABFC" stroke-opacity="0.28" stroke-width="6" stroke-linecap="round" filter="url(#blur8)"/>
+    <path d="M648 866C616 804 570 767 514 746" stroke="#67E8F9" stroke-opacity="0.32" stroke-width="6" stroke-linecap="round" filter="url(#blur8)"/>
+
+    <!-- Ears -->
+    <ellipse cx="297" cy="476" rx="23" ry="42" fill="#CE9069"/>
+    <ellipse cx="503" cy="476" rx="23" ry="42" fill="#C58760"/>
+    <path d="M292 463C286 473 288 490 295 500" stroke="#A96649" stroke-width="4" stroke-linecap="round"/>
+    <path d="M508 463C514 473 512 490 505 500" stroke="#9A5A3F" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Face -->
+    <path d="M400 256C461 256 501 308 501 388C501 431 498 472 486 512C474 559 439 603 400 608C361 603 326 559 314 512C302 472 299 431 299 388C299 308 339 256 400 256Z" fill="url(#skin)"/>
+    <g clip-path="url(#faceClip)">
+      <rect x="290" y="250" width="220" height="370" fill="url(#cheekGlow)"/>
+      <path d="M502 378C500 440 496 483 484 520C471 566 438 604 400 610C440 589 468 552 480 510C491 470 496 428 496 380Z" fill="#8E4E32" fill-opacity="0.3"/>
+      <ellipse cx="344" cy="530" rx="27" ry="17" fill="#D97661" fill-opacity="0.16" filter="url(#blur8)"/>
+      <ellipse cx="456" cy="530" rx="27" ry="17" fill="#D97661" fill-opacity="0.16" filter="url(#blur8)"/>
+      <path d="M300 386C314 340 345 298 400 285C453 294 486 343 500 388C470 362 438 350 402 350C362 350 328 362 300 386Z" fill="#7A4A2F" fill-opacity="0.16" filter="url(#blur8)"/>
+    </g>
+
+    <!-- Hair -->
+    <path d="M296 454C280 402 278 340 299 298C323 246 367 222 415 224C471 226 514 254 526 312C535 354 528 412 512 464C510 422 501 376 478 344C454 356 429 360 404 354C370 367 335 370 302 366C300 397 298 426 296 454Z" fill="url(#hair)"/>
+    <path d="M301 372C297 412 300 447 311 478C319 470 321 439 318 403Z" fill="#14111D"/>
+    <path d="M499 372C503 412 500 447 489 478C481 470 479 439 482 403Z" fill="#0F0D16"/>
+    <path d="M334 300C366 268 418 248 470 262" stroke="#4A4266" stroke-opacity="0.55" stroke-width="5" stroke-linecap="round"/>
+    <path d="M351 323C394 291 442 286 484 306" stroke="#393250" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+    <path d="M307 346C318 316 342 291 372 274" stroke="#4A4266" stroke-opacity="0.5" stroke-width="4" stroke-linecap="round"/>
+    <path d="M416 238C456 233 494 250 516 284" stroke="#5F5680" stroke-opacity="0.34" stroke-width="3" stroke-linecap="round"/>
+    <path d="M453 326C470 333 485 346 496 362" stroke="#09080E" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Eyebrows -->
+    <path d="M326 410C343 395 366 393 386 402" stroke="#2A1B18" stroke-width="8" stroke-linecap="round"/>
+    <path d="M474 410C457 395 434 393 414 402" stroke="#2A1B18" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Eyes -->
+    <ellipse cx="352" cy="463" rx="19" ry="11" fill="#F7EFE7"/>
+    <ellipse cx="448" cy="463" rx="19" ry="11" fill="#F7EFE7"/>
+    <circle cx="352" cy="463" r="8.5" fill="#3C2718"/>
+    <circle cx="448" cy="463" r="8.5" fill="#3C2718"/>
+    <circle cx="352" cy="463" r="4.2" fill="#120B08"/>
+    <circle cx="448" cy="463" r="4.2" fill="#120B08"/>
+    <circle cx="349" cy="460" r="2.4" fill="#FFFFFF"/>
+    <circle cx="445" cy="460" r="2.4" fill="#FFFFFF"/>
+    <path d="M332 462C343 452 361 452 372 460" stroke="#2B1B16" stroke-width="3" stroke-linecap="round"/>
+    <path d="M428 460C439 452 457 452 468 462" stroke="#2B1B16" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Nose -->
+    <path d="M402 470C400 495 394 514 385 526C393 536 411 536 420 527" stroke="#B17354" stroke-width="5" stroke-linecap="round"/>
+    <path d="M385 526C391 532 398 534 404 533" stroke="#975F45" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="385" cy="527" rx="4.5" ry="3" fill="#9E6045" fill-opacity="0.5"/>
+    <ellipse cx="418" cy="527" rx="4.5" ry="3" fill="#9E6045" fill-opacity="0.5"/>
+
+    <!-- Mouth -->
+    <path d="M369 558C386 572 414 573 432 557" stroke="#95564A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M383 577C394 584 407 584 418 576" stroke="#EFB493" stroke-opacity="0.62" stroke-width="4" stroke-linecap="round"/>
+    <path d="M367 553C364 554 362 556 361 560" stroke="#A36650" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round"/>
+    <path d="M434 552C437 553 439 555 441 559" stroke="#A36650" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Glasses -->
+    <path d="M305 451L286 457" stroke="#0F0D14" stroke-width="9" stroke-linecap="round"/>
+    <path d="M495 451L514 457" stroke="#0F0D14" stroke-width="9" stroke-linecap="round"/>
+    <path d="M393 458C398 449 402 449 407 458" stroke="#0F0D14" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="351" cy="462" r="44" fill="url(#lens)" stroke="#0F0D14" stroke-width="9"/>
+    <circle cx="449" cy="462" r="44" fill="url(#lens)" stroke="#0F0D14" stroke-width="9"/>
+    <path d="M324 441C332 430 343 424 356 422" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+    <path d="M422 441C430 430 441 424 454 422" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="324" cy="466" r="3" fill="#F8FAFC" fill-opacity="0.6"/>
+    <circle cx="422" cy="466" r="3" fill="#F8FAFC" fill-opacity="0.45"/>
+
+    <!-- Hair & silhouette rim light -->
+    <path d="M514 456C529 402 532 335 511 288C490 243 452 225 410 225" stroke="#67E8F9" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round" filter="url(#blur8)"/>
+    <path d="M296 452C279 400 282 333 303 289" stroke="#F0ABFC" stroke-opacity="0.3" stroke-width="5" stroke-linecap="round" filter="url(#blur8)"/>
+    <path d="M300 452C283 400 284 332 306 289C329 242 369 223 412 223" stroke="url(#rim)" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Foreground accents -->
+    <path d="M626 720L634 742L656 750L634 758L626 780L618 758L596 750L618 742L626 720Z" fill="#FFFFFF" fill-opacity="0.34"/>
+    <circle cx="186" cy="274" r="6" stroke="#FFFFFF" stroke-opacity="0.36" stroke-width="2"/>
+    <path d="M124 706L207 706" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2" stroke-linecap="round"/>
+    <path d="M124 718L177 718" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Film grain -->
+    <rect width="800" height="1000" filter="url(#grain)" opacity="0.075"/>
+    <rect width="800" height="1000" fill="#000000" opacity="0.06"/>
+  </g>
+</svg>

@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  /* 字体：英文使用 Inter / Space Grotesk，中文回退到系统无衬线字体 */
+  --font-sans: "Inter Variable", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk Variable", "Inter Variable", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", ui-sans-serif, system-ui, sans-serif;
+
+  /* 品牌基础色 */
+  --color-ink: #0a0a0a;
+
+  /* 悬浮卡片使用的轻缓上下浮动 */
+  --animate-float: float 7s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-9px); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* 固定导航高度，避免锚点跳转后标题被遮挡 */
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    overflow-x: clip;
+    background-color: #0a0a0a;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color-scheme: dark;
+  }
+
+  ::selection {
+    background-color: rgb(232 121 249 / 0.3);
+    color: #ffffff;
+  }
+
+  :where(a, button, summary, [tabindex]):focus-visible {
+    outline: 2px solid #f0abfc;
+    outline-offset: 4px;
+  }
+
+  img {
+    user-select: none;
+  }
+}
+
+@utility text-gradient {
+  background-image: linear-gradient(100deg, #c4b5fd 0%, #f0abfc 46%, #67e8f9 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Hero 背景透视网格，向四周渐隐 */
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+  background-position: center top;
+  -webkit-mask-image: radial-gradient(ellipse 85% 70% at 65% 15%, black 0%, transparent 78%);
+  mask-image: radial-gradient(ellipse 85% 70% at 65% 15%, black 0%, transparent 78%);
+}
+
+/* 细腻的颗粒纹理，增加深色背景的质感 */
+@utility bg-noise {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a32;
+  border: 2px solid #0a0a0a;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f4a;
+}
+
+/* 尊重系统“减少动态效果”设置 */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

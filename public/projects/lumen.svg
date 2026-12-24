@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <title>Lumen 灵感笔记应用界面</title>
+  <defs>
+    <linearGradient id="page" x1="224" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F2E9"/>
+      <stop offset="1" stop-color="#F0E8DC"/>
+    </linearGradient>
+    <linearGradient id="sidebar" x1="0" y1="0" x2="224" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E1814"/>
+      <stop offset="1" stop-color="#100D0B"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="964" y1="94" x2="1152" y2="138" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="feature" x1="272" y1="192" x2="704" y2="488" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8D8B7"/>
+      <stop offset="0.48" stop-color="#F0BCB5"/>
+      <stop offset="1" stop-color="#C5A3D8"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(596 262) rotate(121) scale(110)">
+      <stop stop-color="#FFF7E8"/>
+      <stop offset="0.6" stop-color="#FFE0A8"/>
+      <stop offset="1" stop-color="#F7A55D"/>
+    </radialGradient>
+    <linearGradient id="logo" x1="25" y1="31" x2="55" y2="61" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDBA74"/>
+      <stop offset="1" stop-color="#E879F9"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="522" y1="640" x2="686" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5B47A"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="avatar" x1="1120" y1="40" x2="1148" y2="78" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDBA74"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <filter id="shadowCard" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#4A2F1C" flood-opacity="0.1"/>
+    </filter>
+    <filter id="shadowOrange" x="-30%" y="-50%" width="160%" height="200%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#F97316" flood-opacity="0.26"/>
+    </filter>
+    <filter id="shadowFeature" x="-15%" y="-15%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#6D3D47" flood-opacity="0.2"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="featureClip">
+      <rect x="272" y="192" width="432" height="296" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#page)"/>
+  <circle cx="923" cy="86" r="240" fill="#F6E7D8" opacity="0.7"/>
+  <circle cx="1150" cy="684" r="230" fill="#F4E3D4" opacity="0.6"/>
+
+  <!-- Sidebar -->
+  <rect width="224" height="750" fill="url(#sidebar)"/>
+  <circle cx="41" cy="46" r="16" fill="url(#logo)"/>
+  <circle cx="41" cy="46" r="6.5" fill="#18120F"/>
+  <path d="M48 35C52 34 56 36 58 40" stroke="#FFF7EF" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
+  <text x="66" y="55" fill="#FFF8EF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.8">lumen</text>
+
+  <text x="28" y="114" fill="#85766A" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="600" letter-spacing="2">工作区</text>
+  <rect x="18" y="128" width="188" height="44" rx="14" fill="#FFFFFF" fill-opacity="0.09"/>
+  <rect x="30" y="139" width="23" height="23" rx="8" fill="#FB923C" fill-opacity="0.18"/>
+  <path d="M41.5 144L43.4 148.6L48 150.5L43.4 152.4L41.5 157L39.6 152.4L35 150.5L39.6 148.6L41.5 144Z" fill="#FDBA74"/>
+  <text x="65" y="156" fill="#FFFFFF" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="14.5" font-weight="600">今日笔记</text>
+  <circle cx="181" cy="150" r="2.5" fill="#FB923C"/>
+
+  <g font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="14.5" fill="#B7A99C">
+    <rect x="32" y="187" width="18" height="16" rx="5" stroke="#8F8174" stroke-width="1.6"/>
+    <path d="M37 195H45M41 191V199" stroke="#8F8174" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="65" y="200">全部笔记</text>
+    <text x="192" y="200" text-anchor="end" fill="#776A5F" font-size="12">128</text>
+
+    <circle cx="41" cy="242" r="8" stroke="#8F8174" stroke-width="1.6"/>
+    <path d="M41 238V242L44 244" stroke="#8F8174" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="65" y="247">灵感收集</text>
+    <text x="192" y="247" text-anchor="end" fill="#776A5F" font-size="12">24</text>
+
+    <path d="M33 281L40 287L50 276" stroke="#8F8174" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="65" y="294">标签</text>
+  </g>
+
+  <path d="M28 326H196" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="28" y="358" fill="#85766A" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="600" letter-spacing="2">收藏</text>
+  <g font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="14" fill="#C0B2A5">
+    <circle cx="37" cy="387" r="4" fill="#FB923C"/>
+    <text x="65" y="392">设计随笔</text>
+    <circle cx="37" cy="431" r="4" fill="#A78BFA"/>
+    <text x="65" y="436">阅读清单</text>
+    <circle cx="37" cy="475" r="4" fill="#34D399"/>
+    <text x="65" y="480">产品思考</text>
+  </g>
+
+  <rect x="18" y="570" width="188" height="116" rx="20" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="34" y="598" fill="#B5A395" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="12">本周专注</text>
+  <text x="34" y="632" fill="#FFF8EF" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">6 小时 24 分</text>
+  <rect x="34" y="650" width="156" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.12"/>
+  <rect x="34" y="650" width="108" height="5" rx="2.5" fill="url(#bar)"/>
+  <text x="34" y="672" fill="#88796D" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="10.5">目标 8 小时</text>
+
+  <circle cx="39" cy="716" r="17" fill="url(#avatar)"/>
+  <text x="39" y="720" text-anchor="middle" fill="#2A1710" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">LC</text>
+  <text x="65" y="713" fill="#F4E7DA" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="13" font-weight="600">林澈</text>
+  <text x="65" y="729" fill="#8B7C70" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="10.5">Pro 计划</text>
+
+  <!-- Top bar -->
+  <rect x="272" y="38" width="352" height="40" rx="20" fill="#FFFFFF" stroke="#E9E0D5"/>
+  <circle cx="297" cy="56" r="6" stroke="#A49587" stroke-width="1.8"/>
+  <path d="M301.5 60.5L305.5 64.5" stroke="#A49587" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="316" y="62" fill="#A19284" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="12.5">搜索笔记、标签或灵感...</text>
+  <rect x="567" y="47" width="42" height="22" rx="11" fill="#F6F0E8"/>
+  <text x="588" y="62" text-anchor="middle" fill="#9A8A7C" font-family="Segoe UI, sans-serif" font-size="10.5">⌘ K</text>
+
+  <circle cx="1128" cy="58" r="18" fill="url(#avatar)"/>
+  <text x="1128" y="62" text-anchor="middle" fill="#2A1710" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">LC</text>
+  <circle cx="1076" cy="58" r="17" fill="#FFFFFF" stroke="#E9E0D5"/>
+  <path d="M1071 56H1081M1071 61H1078" stroke="#9B8B7C" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="1030" cy="58" r="17" fill="#FFFFFF" stroke="#E9E0D5"/>
+  <path d="M1030 51C1026.5 51 1024 53.6 1024 56.8C1024 59 1025.2 60.9 1027 61.8L1026.4 65L1029.8 63.4C1030.9 63.7 1032.2 63.8 1033.2 63.4C1036.5 62.7 1038 59.8 1038 56.8C1038 53.5 1034.6 51 1030 51Z" stroke="#9B8B7C" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- Header -->
+  <text x="272" y="132" fill="#241A14" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="33" font-weight="700" letter-spacing="-0.6">早上好，林澈</text>
+  <text x="272" y="162" fill="#8A796B" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="14.5">今天也留一点时间给灵感。</text>
+  <rect x="964" y="94" width="188" height="44" rx="22" fill="url(#orange)" filter="url(#shadowOrange)"/>
+  <path d="M1003 116H1015M1009 110V122" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <text x="1062" y="121.5" text-anchor="middle" fill="#FFFFFF" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="14" font-weight="600">记录新灵感</text>
+
+  <!-- Featured note -->
+  <rect x="272" y="192" width="432" height="296" rx="26" fill="url(#feature)" filter="url(#shadowFeature)"/>
+  <g clip-path="url(#featureClip)">
+    <circle cx="612" cy="280" r="116" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="1.6"/>
+    <circle cx="612" cy="280" r="134" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.2" stroke-dasharray="3 9"/>
+    <circle cx="612" cy="280" r="84" fill="url(#sun)" opacity="0.92"/>
+    <path d="M514 306C557 286 613 278 706 292" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+    <path d="M520 324C562 310 610 307 699 314" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+    <path d="M472 260C510 248 534 237 558 218" stroke="#6E3A2A" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round"/>
+    <path d="M646 210C673 214 694 226 711 244" stroke="#FFFFFF" stroke-opacity="0.36" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="536" cy="229" r="5" fill="#FFFFFF" fill-opacity="0.55"/>
+    <path d="M486 200L491 212L503 217L491 222L486 234L481 222L469 217L481 212L486 200Z" fill="#FFFFFF" fill-opacity="0.6"/>
+    <rect x="272" y="368" width="432" height="120" fill="#FFF8F0" fill-opacity="0.12"/>
+  </g>
+  <rect x="296" y="214" width="88" height="29" rx="14.5" fill="#FFFFFF" fill-opacity="0.66"/>
+  <circle cx="312" cy="228.5" r="3" fill="#E07A36"/>
+  <text x="322" y="233" fill="#6C3B1F" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="12" font-weight="600">置顶笔记</text>
+
+  <text x="298" y="396" fill="#2B1A12" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.4">慢下来，才能看见细节</text>
+  <text x="298" y="423" fill="#614131" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="14">关于留白、节奏，以及那些容易被忽略的瞬间。</text>
+  <path d="M298 446H678" stroke="#3B2114" stroke-opacity="0.14"/>
+  <text x="298" y="471" fill="#5A3928" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="12.5">设计随笔</text>
+  <circle cx="358" cy="466.5" r="1.8" fill="#6E4A35" fill-opacity="0.55"/>
+  <text x="369" y="471" fill="#5A3928" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="12.5">6 分钟阅读</text>
+  <circle cx="656" cy="466" r="17" fill="#2B1A12"/>
+  <path d="M650 472L662 460M653 460H662V469" stroke="#FFF8F0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right top note -->
+  <rect x="728" y="192" width="424" height="136" rx="24" fill="#FFFFFF" filter="url(#shadowCard)"/>
+  <rect x="752" y="214" width="58" height="25" rx="12.5" fill="#F5E9DB"/>
+  <text x="781" y="231" text-anchor="middle" fill="#A96536" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="11.5" font-weight="600">方法</text>
+  <text x="752" y="268" fill="#241A14" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="19" font-weight="700">把灵感变成系统的 3 个步骤</text>
+  <text x="752" y="302" fill="#938274" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="12.5">5 分钟阅读 · 12 人收藏</text>
+  <g>
+    <circle cx="1073" cy="226" r="5" fill="#FB923C"/>
+    <circle cx="1096" cy="226" r="5" fill="#F5C4A0"/>
+    <circle cx="1119" cy="226" r="5" fill="#E6D6C8"/>
+    <path d="M1078 226H1091M1101 226H1114" stroke="#E6D6C8" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Quote card -->
+  <rect x="728" y="344" width="424" height="132" rx="24" fill="#1D1713"/>
+  <circle cx="1118" cy="372" r="120" fill="#FB923C" fill-opacity="0.07"/>
+  <text x="750" y="414" fill="#FB923C" font-family="Georgia, serif" font-size="52" font-weight="700">“</text>
+  <text x="788" y="391" fill="#FFF8EF" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="20" font-weight="600">好的工具，应该</text>
+  <text x="788" y="419" fill="#FFF8EF" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="20" font-weight="600">消失在思考里。</text>
+  <text x="788" y="451" fill="#9E8D7F" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="12.5">— Lumen 设计手记</text>
+  <circle cx="1092" cy="435" r="17" fill="#FFFFFF" fill-opacity="0.08"/>
+  <path d="M1086 441L1098 429M1089 429H1098V438" stroke="#F6E6D6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Recent edits -->
+  <rect x="728" y="492" width="424" height="180" rx="24" fill="#FFFFFF" filter="url(#shadowCard)"/>
+  <text x="752" y="525" fill="#241A14" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="16" font-weight="700">最近编辑</text>
+  <text x="1128" y="525" text-anchor="end" fill="#B56C39" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="12" font-weight="600">查看全部 →</text>
+
+  <rect x="752" y="541" width="34" height="34" rx="11" fill="#FDE6D5"/>
+  <rect x="762" y="551" width="14" height="14" rx="4" stroke="#D57A3E" stroke-width="1.6"/>
+  <text x="798" y="557" fill="#2A1E17" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="13.5" font-weight="600">留白，是界面里的呼吸</text>
+  <text x="798" y="575" fill="#9A897B" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="11">2 小时前 · 设计随笔</text>
+
+  <rect x="752" y="583" width="34" height="34" rx="11" fill="#EAE3FA"/>
+  <circle cx="769" cy="600" r="8" stroke="#8B6FC4" stroke-width="1.6"/>
+  <text x="798" y="599" fill="#2A1E17" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="13.5" font-weight="600">关于咖啡与晨间写作</text>
+  <text x="798" y="617" fill="#9A897B" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="11">昨天 · 生活记录</text>
+
+  <rect x="752" y="625" width="34" height="34" rx="11" fill="#DDF4E8"/>
+  <path d="M760 644L766 636L771 641L778 632" stroke="#419771" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="798" y="641" fill="#2A1E17" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="13.5" font-weight="600">2026 灵感清单</text>
+  <text x="798" y="659" fill="#9A897B" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="11">周一 · 灵感收集</text>
+
+  <!-- Weekly stats -->
+  <rect x="272" y="504" width="432" height="168" rx="24" fill="#FFFFFF" filter="url(#shadowCard)"/>
+  <text x="296" y="536" fill="#241A14" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="16" font-weight="700">本周收集</text>
+  <text x="680" y="536" text-anchor="end" fill="#B56C39" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="12" font-weight="600">灵感趋势</text>
+
+  <text x="296" y="624" fill="#241A14" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="54" font-weight="700" letter-spacing="-2">24</text>
+  <text x="370" y="612" fill="#8D7C6E" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="13">条灵感</text>
+  <rect x="404" y="577" width="58" height="25" rx="12.5" fill="#E5F3EA"/>
+  <text x="433" y="594" text-anchor="middle" fill="#34805B" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="11.5" font-weight="600">↑ 8 条</text>
+  <text x="296" y="651" fill="#9A897B" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" font-size="11.5">比上周多 8 条，保持得很好。</text>
+
+  <g>
+    <rect x="512" y="606" width="18" height="30" rx="6" fill="#F0E3D6"/>
+    <rect x="540" y="588" width="18" height="48" rx="6" fill="#F0E3D6"/>
+    <rect x="568" y="599" width="18" height="37" rx="6" fill="#F0E3D6"/>
+    <rect x="596" y="570" width="18" height="66" rx="6" fill="#F0E3D6"/>
+    <rect x="624" y="581" width="18" height="55" rx="6" fill="#F8C69C"/>
+    <rect x="652" y="556" width="18" height="80" rx="6" fill="#F9B278"/>
+    <rect x="680" y="566" width="18" height="70" rx="6" fill="url(#bar)"/>
+  </g>
+  <g fill="#A69687" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="10" text-anchor="middle">
+    <text x="521" y="654">一</text><text x="549" y="654">二</text><text x="577" y="654">三</text><text x="605" y="654">四</text><text x="633" y="654">五</text><text x="661" y="654">六</text><text x="689" y="654">日</text>
+  </g>
+
+  <rect width="1200" height="750" filter="url(#grain)" opacity="0.028"/>
+</svg>
