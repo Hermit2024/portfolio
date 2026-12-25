@@ -1,0 +1,111 @@
+/* 基础重置 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 页面整体居中与深色渐变背景 */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top left, #1e293b, #0f172a 70%);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+
+/* 背景装饰光晕 */
+body::before,
+body::after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  filter: blur(100px);
+  z-index: 0;
+  animation: float 8s ease-in-out infinite alternate;
+}
+
+body::before {
+  background: #38bdf8;
+  top: -100px;
+  left: -100px;
+  opacity: 0.5;
+}
+
+body::after {
+  background: #a855f7;
+  bottom: -100px;
+  right: -100px;
+  opacity: 0.5;
+  animation-delay: -4s;
+}
+
+/* 核心文字卡片样式 */
+.text {
+  position: relative;
+  z-index: 1;
+  padding: 3.5rem 6rem;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5),
+              inset 0 1px 0 0 rgba(255, 255, 255, 0.15);
+  
+  /* 渐变文字 */
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  background-image: linear-gradient(135deg, #ffffff 0%, #94a3b8 50%, #38bdf8 100%);
+
+  /* 入场与悬停动画 */
+  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: default;
+}
+
+.text:hover {
+  transform: translateY(-6px) scale(1.02);
+  border-color: rgba(56, 189, 248, 0.4);
+  box-shadow: 0 30px 60px -12px rgba(56, 189, 248, 0.25),
+              inset 0 1px 0 0 rgba(255, 255, 255, 0.25);
+}
+
+/* 背景光晕漂浮动画 */
+@keyframes float {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    transform: translate(40px, 40px) scale(1.15);
+  }
+}
+
+/* 卡片入场动画 */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 移动端适配 */
+@media (max-width: 600px) {
+  .text {
+    padding: 2rem 3rem;
+    font-size: 2rem;
+  }
+}
